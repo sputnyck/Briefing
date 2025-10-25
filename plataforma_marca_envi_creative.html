@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plataforma de Marca - Envi Creative</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #2c3e50;
+            background: #f8f9fa;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 24px;
+            padding: 60px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+        }
+
+        h1 {
+            font-size: 2.8em;
+            font-weight: 700;
+            color: #1a1a1a;
+            margin-bottom: 16px;
+            letter-spacing: -0.5px;
+        }
+
+        h2 {
+            font-size: 2em;
+            font-weight: 600;
+            color: #1a1a1a;
+            margin-top: 60px;
+            margin-bottom: 32px;
+            padding-bottom: 16px;
+            border-bottom: 3px solid #4FC3F7;
+        }
+
+        h3 {
+            font-size: 1.4em;
+            font-weight: 600;
+            color: #2c3e50;
+            margin-top: 40px;
+            margin-bottom: 20px;
+        }
+
+        h4 {
+            font-size: 1.1em;
+            font-weight: 600;
+            color: #495057;
+            margin-top: 28px;
+            margin-bottom: 12px;
+        }
+
+        p {
+            margin-bottom: 20px;
+            color: #495057;
+            font-size: 1.05em;
+        }
+
+        .subtitle {
+            font-size: 1.2em;
+            color: #6c757d;
+            margin-bottom: 48px;
+        }
+
+        .card {
+            background: linear-gradient(135deg, #4FC3F7 0%, #29B6F6 100%);
+            color: white;
+            padding: 40px;
+            border-radius: 20px;
+            margin: 40px 0;
+            box-shadow: 0 8px 24px rgba(79, 195, 247, 0.25);
+        }
+
+        .card h3 {
+            color: white;
+            margin-top: 0;
+        }
+
+        .card p {
+            color: rgba(255,255,255,0.95);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+            margin: 32px 0;
+        }
+
+        .grid-item {
+            background: #f8f9fa;
+            padding: 28px;
+            border-radius: 16px;
+            border-left: 4px solid #4FC3F7;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .grid-item:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        }
+
+        .grid-item h4 {
+            color: #4FC3F7;
+            margin-top: 0;
+        }
+
+        .highlight-box {
+            background: #E1F5FE;
+            border-left: 4px solid #4FC3F7;
+            padding: 24px;
+            border-radius: 12px;
+            margin: 24px 0;
+        }
+
+        .highlight-box strong {
+            color: #0288D1;
+            font-weight: 600;
+        }
+
+        .section-divider {
+            height: 2px;
+            background: linear-gradient(90deg, #4FC3F7, transparent);
+            margin: 60px 0;
+            border-radius: 2px;
+        }
+
+        ul {
+            margin: 20px 0 20px 24px;
+            color: #495057;
+        }
+
+        li {
+            margin-bottom: 12px;
+            padding-left: 8px;
+        }
+
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 20px;
+            margin: 32px 0;
+        }
+
+        .value-card {
+            background: white;
+            border: 2px solid #e9ecef;
+            padding: 24px;
+            border-radius: 16px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .value-card:hover {
+            border-color: #4FC3F7;
+            transform: translateY(-4px);
+            box-shadow: 0 8px 20px rgba(79, 195, 247, 0.2);
+        }
+
+        .value-icon {
+            font-size: 2.4em;
+            margin-bottom: 12px;
+        }
+
+        .value-card h4 {
+            margin: 8px 0;
+            color: #0288D1;
+        }
+
+        .platform-section {
+            background: #ffffff;
+            border: 2px solid #e9ecef;
+            padding: 40px;
+            border-radius: 20px;
+            margin: 40px 0;
+        }
+
+        .platform-section h3 {
+            margin-top: 0;
+            color: #0288D1;
+        }
+
+        .emoji {
+            font-size: 1.2em;
+            margin-right: 8px;
+        }
+
+        strong {
+            color: #2c3e50;
+            font-weight: 600;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 32px 24px;
+            }
+
+            h1 {
+                font-size: 2em;
+            }
+
+            h2 {
+                font-size: 1.6em;
+            }
+
+            .grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Plataforma de Marca</h1>
+        <p class="subtitle">Envi Creative - Estratégia e Posicionamento</p>
+
+        <div class="section-divider"></div>
+
+        <h2>📊 Análise Estratégica</h2>
+
+        <h3>O quê? Como? Por quê?</h3>
+        
+        <div class="grid">
+            <div class="grid-item">
+                <h4>O que a Envi Creative faz?</h4>
+                <p>A Envi Creative é uma agência de marketing digital que cria estratégias de comunicação e conteúdo para empresas que desejam se posicionar de forma diferenciada no ambiente digital. Oferece social media estratégico e produção audiovisual de alta qualidade, podendo integrar-se com parceiros especializados em design e tráfego quando necessário.</p>
+                <p style="font-size: 0.95em; color: #6c757d; font-style: italic;">Nota: Os serviços principais da Envi são social media e produção de vídeo. Design e tráfego pago podem ser integrados através de parcerias estratégicas quando o projeto demanda, mas não são ofertas principais da casa.</p>
+            </div>
+            
+            <div class="grid-item">
+                <h4>Como a Envi Creative faz?</h4>
+                <p>Através de uma abordagem humanizada e estratégica que equilibra criatividade com resultados mensuráveis. Trata cada cliente como parceiro e desenvolve narrativas autênticas baseadas em métricas concretas, sempre com comunicação clara e acessível.</p>
+            </div>
+            
+            <div class="grid-item">
+                <h4>Por que a Envi Creative faz?</h4>
+                <p>Porque acredita que o marketing digital vai além do digital em si - é emocional, comercial e estratégico. Nasceu da busca por liberdade criativa e expressão autêntica, com o propósito de conectar pessoas e marcas através de histórias genuínas que geram valor real e mensurável.</p>
+            </div>
+        </div>
+
+        <h3>Personalidade da marca</h3>
+        
+        <p>Se a Envi Creative fosse uma pessoa, seria aquela que te recebe com um café quentinho, escuta de verdade e entende suas ideias como um amigo próximo. Tem fala clara e direta, sem arrogância ou jargões desnecessários. É confiável, estratégica e carismática, conseguindo equilibrar proximidade com profissionalismo de forma natural.</p>
+
+        <div class="highlight-box">
+            <p><strong>Essência da personalidade:</strong> Inteligente sem ser complicada, criativa sem ser caótica, profissional sem ser distante, inspiradora sem ser piegas. É a pessoa que simplifica complexidade, que traduz estratégia em conversa e que se importa genuinamente com os resultados tanto quanto você.</p>
+        </div>
+
+        <div class="values-grid">
+            <div class="value-card">
+                <div class="value-icon">💡</div>
+                <h4>Criativa</h4>
+                <p>Pensa fora da caixa com soluções inovadoras</p>
+            </div>
+            <div class="value-card">
+                <div class="value-icon">🤝</div>
+                <h4>Parceira</h4>
+                <p>Cria vínculos reais e genuínos</p>
+            </div>
+            <div class="value-card">
+                <div class="value-icon">🎯</div>
+                <h4>Estratégica</h4>
+                <p>Equilibra criatividade com resultados</p>
+            </div>
+            <div class="value-card">
+                <div class="value-icon">✨</div>
+                <h4>Autêntica</h4>
+                <p>Comunica com clareza e verdade</p>
+            </div>
+        </div>
+
+        <h3>Posicionamento</h3>
+        
+        <div class="card">
+            <h3>Declaração de posicionamento</h3>
+            <p style="font-size: 1.2em; line-height: 1.8;"><strong>Para empresas e profissionais estruturados de médio a alto ticket que valorizam comunicação estratégica e resultados mensuráveis, a Envi Creative é a agência de marketing digital que transforma marcas em referências através de storytelling autêntico e estratégias baseadas em métricas, porque equilibra criatividade genuína com rigor estratégico em uma parceria humanizada que vai além da prestação de serviços.</strong></p>
+        </div>
+
+        <p>A Envi se posiciona fora da curva em um mercado saturado de agências que prometem resultados similares através de fórmulas replicáveis. Enquanto outras competem através de extravagância visual ou volume de produção, a Envi conquista território através de criatividade estratégica e resultados consistentes.</p>
+
+        <div class="platform-section" style="background: #f8f9fa; border: 2px solid #4FC3F7;">
+            <h3 style="color: #0288D1; margin-top: 0;">Core da marca: Por que isso importa?</h3>
+            
+            <div class="grid" style="margin-top: 32px;">
+                <div style="background: white; padding: 32px; border-radius: 16px; border: 2px solid #fee; box-shadow: 0 2px 8px rgba(0,0,0,0.04);">
+                    <h4 style="color: #e74c3c; margin-top: 0; margin-bottom: 24px;">Outras agências competem por:</h4>
+                    <p style="color: #495057; line-height: 2; margin: 0;">
+                        Extravagância visual<br>
+                        Volume de produção<br>
+                        Promessas grandiosas<br>
+                        Fórmulas replicáveis
+                    </p>
+                </div>
+
+                <div style="background: linear-gradient(135deg, #E1F5FE 0%, #B3E5FC 100%); padding: 32px; border-radius: 16px; border: 2px solid #4FC3F7; box-shadow: 0 4px 12px rgba(79, 195, 247, 0.2);">
+                    <h4 style="color: #0288D1; margin-top: 0; margin-bottom: 24px;">A Envi compete por:</h4>
+                    <p style="color: #01579B; line-height: 2; margin: 0; font-weight: 600;">
+                        Confiança real<br>
+                        Envolvimento de verdade<br>
+                        Resultados consistentes<br>
+                        Histórias autênticas
+                    </p>
+                </div>
+            </div>
+
+            <p style="margin-top: 28px; font-size: 1.1em; color: #2c3e50; font-weight: 500;">
+                Esse é o coração da Envi: fazer marcas serem vistas, lembradas e escolhidas através de criatividade estratégica.
+            </p>
+        </div>
+
+        <div class="highlight-box">
+            <p><strong>Território de marca:</strong> Ambiente criativo e ambiente de imaginação - um espaço onde criatividade não é apenas ferramenta, mas a própria atmosfera que envolve cada projeto, estratégia e história contada.</p>
+        </div>
+
+        <h3>Promessa</h3>
+        
+        <p><strong>"Presença com propósito para marcas que querem ser vistas, lembradas e escolhidas."</strong></p>
+
+        <p>A Envi promete criar estratégias e conteúdos de marketing digital que posicionam empresas no ambiente digital através de três pilares fundamentais:</p>
+
+        <ul>
+            <li><strong>Ser visto:</strong> Presença digital estratégica que garante visibilidade</li>
+            <li><strong>Ser lembrado:</strong> Criação de conexões emocionais e memoráveis que transcendem o momento da interação</li>
+            <li><strong>Ser escolhido:</strong> Preferência conquistada através de posicionamento consistente e valor percebido</li>
+        </ul>
+
+        <p>Tudo construído sobre métricas e acompanhamentos concretos, garantindo que a criatividade nunca se dissocie dos resultados mensuráveis.</p>
+
+        <h3>Pilares fundamentais</h3>
+
+        <div class="grid">
+            <div class="grid-item">
+                <h4>1. Criatividade estratégica</h4>
+                <p>Pensamento fora da caixa que reconhece que marketing digital vai além do digital em si - é emocional, comercial e estratégico. Cada peça de conteúdo é parte de uma narrativa maior que posiciona a marca ao longo do tempo.</p>
+            </div>
+
+            <div class="grid-item">
+                <h4>2. Parceria de verdade</h4>
+                <p>Clientes são tratados como parceiros, não como contas. A Envi investe tempo em entender o negócio de verdade e se envolve nos resultados, gerando confiança, clareza e constância.</p>
+            </div>
+
+            <div class="grid-item">
+                <h4>3. Humanização inteligente</h4>
+                <p>Marketing digital como processo leve, acolhedor e inteligente. Afastamento consciente de jargões técnicos excessivos e postura corporativa distante, mantendo rigor estratégico com proximidade e carisma.</p>
+            </div>
+
+            <div class="grid-item">
+                <h4>4. Resultados mensuráveis</h4>
+                <p>Tudo construído sobre métricas e acompanhamentos concretos. A criatividade está sempre a serviço da estratégia e os resultados falam mais alto que o portfólio, garantindo ROI e valor percebido.</p>
+            </div>
+        </div>
+
+        <div class="section-divider"></div>
+
+        <h2>🎯 Público</h2>
+
+        <h3>Perfil do cliente ideal</h3>
+
+        <div class="highlight-box">
+            <p><strong>Perfil demográfico e firmográfico:</strong></p>
+            <ul>
+                <li>Clientes de médio para alto ticket</li>
+                <li>Empresas estruturadas com faturamento a partir de R$ 40 mil/mês</li>
+                <li>Faixa etária: 25 a 50 anos</li>
+                <li>Capacidade real de investir em comunicação estratégica de forma consistente</li>
+            </ul>
+        </div>
+
+        <p><strong>Segmentos prioritários:</strong></p>
+
+        <div class="grid">
+            <div class="grid-item">
+                <h4>Profissionais de saúde e beleza</h4>
+                <p>Nutricionistas, médicos, psicólogos e esteticistas que precisam comunicar serviços de alto valor de forma humanizada e estratégica.</p>
+            </div>
+
+            <div class="grid-item">
+                <h4>Profissionais do direito</h4>
+                <p>Advogados e consultores jurídicos que precisam traduzir expertise técnica em comunicação acessível e engajadora.</p>
+            </div>
+
+            <div class="grid-item">
+                <h4>Arquitetos e designers</h4>
+                <p>Profissionais que trabalham com projetos visuais complexos e precisam de comunicação à altura da qualidade de seu trabalho.</p>
+            </div>
+
+            <div class="grid-item">
+                <h4>Consultores especializados</h4>
+                <p>Profissionais que vendem conhecimento e experiência e precisam se posicionar como autoridades em suas áreas.</p>
+            </div>
+
+            <div class="grid-item">
+                <h4>Empresas de produtos premium</h4>
+                <p>Negócios que precisam comunicar diferenciação e valor além do produto em si.</p>
+            </div>
+
+            <div class="grid-item">
+                <h4>Marcas técnicas</h4>
+                <p>Negócios especializados que precisam ser comunicados de forma criativa e leve, transformando complexidade em clareza.</p>
+            </div>
+        </div>
+
+        <h3>Dores, frustrações e o que a marca oferece</h3>
+
+        <div class="grid">
+            <div class="grid-item">
+                <h4>😤 Dor: Marketing genérico e padronizado</h4>
+                <p><strong>Frustração:</strong> Cansaço de agências que entregam conteúdo replicável, sem personalização ou estratégia genuína para o negócio.</p>
+                <p><strong>Solução Envi:</strong> Experiência criativa única e personalizada, onde cada cliente recebe estratégias customizadas que respeitam sua essência.</p>
+            </div>
+
+            <div class="grid-item">
+                <h4>😤 Dor: Falta de resultados mensuráveis</h4>
+                <p><strong>Frustração:</strong> Investimento em marketing sem clareza sobre ROI, com relatórios cheios de métricas de vaidade que não geram insights acionáveis.</p>
+                <p><strong>Solução Envi:</strong> Criatividade sempre baseada em métricas e acompanhamentos concretos, com transparência total sobre resultados e impacto comercial.</p>
+            </div>
+
+            <div class="grid-item">
+                <h4>😤 Dor: Comunicação técnica e distante</h4>
+                <p><strong>Frustração:</strong> Agências que usam jargões excessivos, se escondem atrás de termos técnicos e mantêm relacionamento frio e corporativo.</p>
+                <p><strong>Solução Envi:</strong> Abordagem humanizada e inteligente, como "tomar um café com aquele amigo que entende seu negócio", com clareza e proximidade genuína.</p>
+            </div>
+
+            <div class="grid-item">
+                <h4>😤 Dor: Ser mais uma conta, não parceiro</h4>
+                <p><strong>Frustração:</strong> Sensação de ser apenas um número, com comunicação superficial limitada a relatórios mensais e pouco envolvimento real.</p>
+                <p><strong>Solução Envi:</strong> Tratamento como parceiro de verdade, com envolvimento real nos resultados e comprometimento com o sucesso do cliente.</p>
+            </div>
+
+            <div class="grid-item">
+                <h4>😤 Dor: Dificuldade em se diferenciar</h4>
+                <p><strong>Frustração:</strong> Competir em mercados saturados sem conseguir destacar sua proposta de valor e se posicionar como referência.</p>
+                <p><strong>Solução Envi:</strong> Estratégias que posicionam fora da curva, construindo autoridade através de storytelling autêntico e comunicação distintiva.</p>
+            </div>
+
+            <div class="grid-item">
+                <h4>😤 Dor: Processo complexo e confuso</h4>
+                <p><strong>Frustração:</strong> Marketing digital que parece complicado demais, com múltiplos fornecedores que não se comunicam bem.</p>
+                <p><strong>Solução Envi:</strong> Processo leve e integrado, com foco estratégico em social media e produção audiovisual de qualidade, orquestrando toda a narrativa de conteúdo de forma coesa.</p>
+            </div>
+        </div>
+
+        <h3>Sistema de valores do público</h3>
+
+        <p>O que esse público valoriza profundamente:</p>
+
+        <ul>
+            <li><strong>Inovação inteligente:</strong> Posicionamento diferenciado como caminho para relevância em mercados competitivos</li>
+            <li><strong>ROI e resultados concretos:</strong> Comunicação como investimento estratégico, não como despesa ou vaidade</li>
+            <li><strong>Ser referência:</strong> Aspiração de ser a primeira marca que vem à mente na sua categoria</li>
+            <li><strong>Transparência e clareza:</strong> Compreensão clara do que está sendo feito, por que e quais resultados estão sendo alcançados</li>
+            <li><strong>Parceria de verdade:</strong> Relacionamento real com envolvimento mútuo no sucesso</li>
+            <li><strong>Construção de marca:</strong> Visão de longo prazo que entende reputação e presença digital como ativos crescentes</li>
+        </ul>
+
+        <div class="section-divider"></div>
+
+        <h2>🤝 Stakeholders</h2>
+
+        <h3>Stakeholders primários</h3>
+
+        <div class="grid">
+            <div class="grid-item">
+                <h4>Clientes diretos</h4>
+                <p>Empresários e profissionais de 25 a 50 anos, donos de empresas estruturadas de médio a alto ticket, que valorizam comunicação estratégica e estão dispostos a investir em marketing digital como parceria de longo prazo.</p>
+            </div>
+
+            <div class="grid-item">
+                <h4>Equipe interna</h4>
+                <p>Profissionais criativos e estratégicos que compartilham os valores da marca e atuam como extensão da filosofia Envi nos projetos dos clientes.</p>
+            </div>
+        </div>
+
+        <h3>Stakeholders secundários</h3>
+
+        <div class="grid">
+            <div class="grid-item">
+                <h4>Parceiros estratégicos</h4>
+                <p>Fornecedores de serviços complementares, produtores de conteúdo freelancers, consultores especializados que contribuem para entregas específicas.</p>
+            </div>
+
+            <div class="grid-item">
+                <h4>Audiência dos clientes</h4>
+                <p>Público final que consome o conteúdo criado pela Envi para seus clientes - seu sucesso e engajamento valida a estratégia da agência.</p>
+            </div>
+
+            <div class="grid-item">
+                <h4>Comunidade de marketing digital</h4>
+                <p>Profissionais do setor, potenciais colaboradores e referências que influenciam a percepção da marca no mercado.</p>
+            </div>
+        </div>
+
+        <div class="section-divider"></div>
+
+        <h2>🎭 Arquétipo</h2>
+
+        <div class="card">
+            <h3>Arquétipo principal: O Criador</h3>
+            <p style="font-size: 1.1em; line-height: 1.8;">O Criador é movido pela necessidade de dar vida a algo novo e original. Valoriza autenticidade, expressão e inovação. Tem visão de transformar ideias em realidade tangível e deixar um legado criativo. É o arquétipo perfeito para a Envi Creative, que nasceu da busca por liberdade criativa e expressão autêntica.</p>
+        </div>
+
+        <h3>Características do arquétipo Criador na Envi Creative</h3>
+
+        <div class="grid">
+            <div class="grid-item">
+                <h4>Motivação</h4>
+                <p>Criar algo de valor duradouro, expressar visão única e transformar marcas através de storytelling autêntico.</p>
+            </div>
+
+            <div class="grid-item">
+                <h4>Medo</h4>
+                <p>Ser mediocre, replicar fórmulas vazias e criar conteúdo genérico sem significado real.</p>
+            </div>
+
+            <div class="grid-item">
+                <h4>Estratégia</h4>
+                <p>Desenvolver habilidades artísticas e técnicas, pensar fora da caixa e criar narrativas que conectam emocionalmente.</p>
+            </div>
+
+            <div class="grid-item">
+                <h4>Dom</h4>
+                <p>Criatividade, imaginação e capacidade de materializar visões em estratégias concretas que geram resultados.</p>
+            </div>
+        </div>
+
+        <h3>Arquétipo secundário: O Sábio</h3>
+
+        <p>A Envi também carrega traços do Sábio, que busca verdade e compartilha conhecimento. Isso se manifesta na abordagem educativa, na comunicação clara sem jargões e no compromisso com métricas e resultados concretos. A combinação Criador + Sábio cria uma personalidade única: criativa e estratégica, inovadora e confiável, inspiradora e inteligente.</p>
+
+        <div class="section-divider"></div>
+
+        <h2>📣 Manifesto de marca</h2>
+
+        <div class="platform-section" style="background: linear-gradient(135deg, #4FC3F7 0%, #29B6F6 100%); color: white; border: none;">
+            <h3 style="color: white; font-size: 1.8em; margin-bottom: 24px;">O manifesto Envi Creative</h3>
+            
+            <p style="font-size: 1.15em; line-height: 1.9; color: rgba(255,255,255,0.98); margin-bottom: 20px;">
+                Acreditamos que toda marca tem uma história que merece ser contada de forma autêntica.
+            </p>
+
+            <p style="font-size: 1.15em; line-height: 1.9; color: rgba(255,255,255,0.98); margin-bottom: 20px;">
+                Em um mundo saturado de conteúdo genérico e promessas vazias, escolhemos o caminho da criatividade genuína. Não replicamos fórmulas. Não impressionamos com jargões. Não tratamos marcas como números.
+            </p>
+
+            <p style="font-size: 1.15em; line-height: 1.9; color: rgba(255,255,255,0.98); margin-bottom: 20px;">
+                Criamos ambientes onde a imaginação respira e a estratégia floresce.
+            </p>
+
+            <p style="font-size: 1.15em; line-height: 1.9; color: rgba(255,255,255,0.98); margin-bottom: 20px;">
+                Acreditamos que o digital vai além das telas — é emocional, comercial e estratégico. É sobre conectar pessoas por meio de narrativas que fazem sentido, geram valor real e transformam marcas em referência.
+            </p>
+
+            <p style="font-size: 1.15em; line-height: 1.9; color: rgba(255,255,255,0.98); margin-bottom: 20px;">
+                Para nós, você não é uma conta. Você é parceiro. E como parceiros, nos envolvemos de verdade. Criamos vínculos reais. Investimos tempo em entender seu negócio. Nos importamos com seus resultados tanto quanto você.
+            </p>
+
+            <p style="font-size: 1.15em; line-height: 1.9; color: rgba(255,255,255,0.98); margin-bottom: 20px;">
+                Somos a agência que senta com você para tomar um café e sair daquela conversa com soluções criativas que fazem sentido. Falamos claro, sem complicações. Entregamos o que prometemos. Mostramos resultados concretos.
+            </p>
+
+            <p style="font-size: 1.15em; line-height: 1.9; color: rgba(255,255,255,0.98); margin-bottom: 20px;">
+                Porque acreditamos que criatividade sem estratégia é velejar sem rumo. Estratégia sem criatividade é navegar sem vento. Mas quando as duas se encontram, marcas alcançam novos horizontes.
+            </p>
+
+            <p style="font-size: 1.25em; line-height: 1.9; color: white; margin-bottom: 0; margin-top: 32px; font-weight: 600;">
+                Somos presença com propósito. Para marcas que querem ser vistas, lembradas e escolhidas.
+            </p>
+
+            <p style="font-size: 1.25em; line-height: 1.9; color: white; margin-bottom: 0; font-weight: 600;">
+                Somos Envi Creative.
+            </p>
+        </div>
+
+        <div class="section-divider"></div>
+
+        <h2>🎨 Plataforma de marca</h2>
+
+        <div class="platform-section">
+            <h3>Posicionamento</h3>
+            <p><strong>Presença com propósito para marcas que querem ser vistas, lembradas e escolhidas.</strong></p>
+            <p>A Envi Creative é a agência de marketing digital que transforma marcas em referências através de storytelling autêntico e estratégias baseadas em métricas, equilibrando criatividade com rigor estratégico em uma parceria humanizada.</p>
+        </div>
+
+        <div class="platform-section">
+            <h3>Propósito</h3>
+            <p>Conectar pessoas e marcas através de histórias e conteúdos autênticos que geram valor real e mensurável, criando ambientes onde a imaginação tem espaço para respirar e se expandir.</p>
+        </div>
+
+        <div class="platform-section">
+            <h3>Diferenciais</h3>
+            <ul>
+                <li><strong>Parceria de verdade:</strong> Clientes tratados como parceiros, não como contas, com comprometimento real nos resultados</li>
+                <li><strong>Criatividade estratégica:</strong> Pensamento fora da caixa que equilibra inovação com métricas concretas e ROI mensurável</li>
+                <li><strong>Humanização inteligente:</strong> Comunicação clara e acessível, como "tomar café com aquele amigo que entende seu negócio"</li>
+                <li><strong>Integração estratégica:</strong> Social media e produção audiovisual trabalhando de forma coesa para construir narrativas consistentes</li>
+                <li><strong>Assinatura criativa:</strong> Trabalhos reconhecíveis pela qualidade estratégica e consistência, não por elementos extravagantes</li>
+            </ul>
+        </div>
+
+        <div class="platform-section">
+            <h3>Valores</h3>
+            
+            <div class="values-grid">
+                <div class="value-card">
+                    <div class="value-icon">✨</div>
+                    <h4>Autenticidade</h4>
+                    <p>Não ser mais do mesmo. Criar com propósito e verdade, fugindo de fórmulas replicáveis.</p>
+                </div>
+
+                <div class="value-card">
+                    <div class="value-icon">💡</div>
+                    <h4>Criatividade estratégica</h4>
+                    <p>Inovação sempre a serviço dos resultados, onde criatividade encontra objetivo.</p>
+                </div>
+
+                <div class="value-card">
+                    <div class="value-icon">🤝</div>
+                    <h4>Parceria verdadeira</h4>
+                    <p>Vínculos reais e comprometimento mútuo com o sucesso.</p>
+                </div>
+
+                <div class="value-card">
+                    <div class="value-icon">💬</div>
+                    <h4>Clareza</h4>
+                    <p>Comunicação transparente e acessível, sem jargões desnecessários ou complicações artificiais.</p>
+                </div>
+
+                <div class="value-card">
+                    <div class="value-icon">📊</div>
+                    <h4>Resultados mensuráveis</h4>
+                    <p>Tudo construído sobre métricas concretas que demonstram impacto real no negócio.</p>
+                </div>
+
+                <div class="value-card">
+                    <div class="value-icon">🎯</div>
+                    <h4>Excelência</h4>
+                    <p>Entregar o que promete com consistência, se importando tanto quanto o cliente.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="platform-section">
+            <h3>Personalidade</h3>
+            
+            <h4>Como a marca se comporta e fala</h4>
+            <ul>
+                <li><strong>Tom de voz:</strong> Amigável, conversacional e próximo, como dialogar com um amigo inteligente</li>
+                <li><strong>Estilo:</strong> Claro e direto, sem arrogância. Simplifica complexidade com inteligência prática</li>
+                <li><strong>Atitude:</strong> Confiável e comprometida. Escuta atentamente e cria laços verdadeiros</li>
+                <li><strong>Evita:</strong> Tons provocativos, formalidade excessiva, jargões técnicos desnecessários, promessas vazias</li>
+            </ul>
+
+            <h4>Características de personalidade</h4>
+            <p>Inspiradora sem ser piegas | Amigável sem ser superficial | Minimalista sem ser fria | Autoritária (expertise) sem ser arrogante | Educativa sem ser condescendente | Empoderadora com base real</p>
+
+            <h4>Adjetivos que definem a marca</h4>
+            <p>Criativa • Estratégica • Autêntica • Parceira • Inteligente • Confiável • Carismática • Clara • Comprometida • Humana</p>
+        </div>
+
+        <div class="platform-section">
+            <h3>Público</h3>
+            
+            <h4>Perfil demográfico</h4>
+            <ul>
+                <li>Idade: 25 a 50 anos</li>
+                <li>Empresas estruturadas com faturamento mínimo de R$ 40 mil/mês</li>
+                <li>Clientes de médio a alto ticket</li>
+                <li>Capacidade de investimento consistente em comunicação estratégica</li>
+            </ul>
+
+            <h4>Segmentos prioritários</h4>
+            <p>Profissionais de saúde e beleza • Profissionais do direito • Arquitetos • Consultores especializados • Empresas de produtos premium • Serviços especializados • Negócios regionais aspirantes a referência • Marcas técnicas</p>
+
+            <h4>Perfil psicográfico</h4>
+            <ul>
+                <li>Entendem o valor real de comunicação estratégica</li>
+                <li>Conectam-se com storytelling autêntico e envolvente</li>
+                <li>Querem posicionar suas marcas de forma distintiva</li>
+                <li>Buscam se tornar referências estando fora da curva</li>
+                <li>Abertos à criatividade e confiantes para experimentar</li>
+                <li>Desejam parceria estratégica, não apenas executores</li>
+                <li>Valorizam ROI, transparência e construção de marca de longo prazo</li>
+            </ul>
+        </div>
+
+        <div class="section-divider"></div>
+
+        <h2>🎯 Direcionamentos estratégicos</h2>
+
+        <h3>Identidade visual</h3>
+
+        <div class="highlight-box">
+            <p><strong>Direcionamento estético:</strong> A identidade visual deve ser marcante mas não extravagante, demonstrar seriedade mas não perder adaptabilidade criativa. Algo leve que mostre profissionalismo e credibilidade sem perder a essência de criatividade que pode ser flexibilizada conforme o contexto.</p>
+        </div>
+
+        <p><strong>Características desejadas:</strong></p>
+        <ul>
+            <li>Sofisticação sem ostentação</li>
+            <li>Criatividade sem caos</li>
+            <li>Profissionalismo sem rigidez</li>
+            <li>Versatilidade de aplicação</li>
+            <li>Reconhecimento imediato sem elementos gritantes</li>
+        </ul>
+
+        <p><strong>Evitar:</strong></p>
+        <ul>
+            <li>Cores muito intensas ou "chegadas demais"</li>
+            <li>Fontes muito fortes que chamam atenção para si mesmas</li>
+            <li>Elementos extravagantes ou exagerados</li>
+            <li>Tudo que seja visualmente cansativo</li>
+        </ul>
+
+        <h3>Identidade verbal</h3>
+
+        <p><strong>Tom de voz amigável e conversacional:</strong></p>
+        <ul>
+            <li>Fala clara e direta, como conversa com amigo próximo</li>
+            <li>Simplicidade inteligente que traduz complexidade em clareza</li>
+            <li>Transparência sobre processos e resultados</li>
+            <li>Evita jargões técnicos desnecessários</li>
+            <li>Equilibra proximidade com profissionalismo</li>
+        </ul>
+
+        <p><strong>Exemplos de comunicação:</strong></p>
+        <ul>
+            <li>✅ "Vamos tomar um café e entender seu negócio?"</li>
+            <li>✅ "Sua marca tem uma história. Vamos contá-la de um jeito que as pessoas não esquecem."</li>
+            <li>✅ "Marketing digital pode ser simples quando você tem a parceira certa."</li>
+            <li>❌ "Implementamos soluções de growth hacking com metodologia ágil e KPIs robustos."</li>
+            <li>❌ "Somos disruptivos no ecossistema de marketing digital B2B."</li>
+        </ul>
+
+        <h3>Estratégia de comunicação</h3>
+
+        <div class="grid">
+            <div class="grid-item">
+                <h4>Narrativa de origem</h4>
+                <p>Explorar a história autêntica da marca, nascida da busca por liberdade criativa e expressão genuína. Humanizar a agência criando identificação com empreendedores que também se sentem sufocados pela padronização.</p>
+            </div>
+
+            <div class="grid-item">
+                <h4>Metáfora do café</h4>
+                <p>Usar sutilmente o símbolo do café como representação de conexão, pausa criativa, conversa próxima e momento onde as melhores ideias surgem.</p>
+            </div>
+
+            <div class="grid-item">
+                <h4>Histórias transformadoras</h4>
+                <p>Posicionar como agência que transforma produtos em narrativas, números em significado, marcas em movimentos. Vender capacidade de contar histórias memoráveis.</p>
+            </div>
+
+            <div class="grid-item">
+                <h4>Prova social estratégica</h4>
+                <p>Criar assinatura criativa reconhecível nos trabalhos dos clientes, demonstrando qualidade através da consistência estratégica, não da extravagância visual.</p>
+            </div>
+        </div>
+
+        <div class="section-divider"></div>
+
+        <p style="text-align: center; color: #6c757d; font-size: 0.95em; margin-top: 60px;">
+            Plataforma de marca desenvolvida para Envi Creative<br>
+            Documento estratégico para orientação de identidade e comunicação
+        </p>
+
+    </div>
+</body>
+</html>
